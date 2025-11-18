@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp6.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Kalkulator BMI"
+                />
+            <Entry
+                x:Name="HeightEntry"
+                Placeholder="Wzrost (cm)"
+                Keyboard="Numeric"
+                />
+            <Entry
+                x:Name="WeightEntry"
+                Placeholder="Waga (kg)"
+                Keyboard="Numeric"
+            />
+            <Button
+                Text="Oblicz BMI"
+                Clicked="OnCalculateBMI"
+                />
+            <Label
+                x:Name="ResultLabel"
+                />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
